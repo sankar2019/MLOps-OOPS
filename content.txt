@@ -1,0 +1,11 @@
+1. class and obj (example)
+2. Class has data/attributes and functions/methods
+    > attributes get called itself (meaning, when the class is called, the constructor / the init method will initialize the attributes automatically) but methods are called manually (meaning, unless we call the methods manually, they will not be called or initiated)
+3. Why Python is called OOP? - Everything in Python is an object. In many other languages, basic 
+    data types like integers are just "raw data". In Python, even a simple integer is a full-blown object with its own methods. 
+    Python supports all th four pillars (encapsulation, Inheritance, Polymorphisn, Abstraction) of OOP.
+4. Advantages of OOPS:
+    > You can create your own datatype
+    > Code reusability
+    > debugging
+    > easy to colab
